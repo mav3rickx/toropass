@@ -29,11 +29,11 @@ That is the primary value of this project: a deployed, usable identity reference
 Usage Guide:
 - [Integration article](https://dev.to/maverick_3_0/add-sign-in-with-toropass-to-your-flutter-app-on-toronet-50eh)
 
-- [![Watch the ToroPass Toronet demo](https://img.youtube.com/vi/tLzgTVgMZBE/maxresdefault.jpg)](https://youtu.be/tLzgTVgMZBE)
+- [![Watch the ToroPass Toronet demo](https://img.youtube.com/vi/wK3rkSzY9C8/maxresdefault.jpg)](https://youtu.be/wK3rkSzY9C8)
 
 - [ToroPass Client Example README](packages/toropass_client/example/README.md)
 
-**Demo video:** [ToroPass: Full-Stack Toronet Identity Reference Demo](https://youtu.be/tLzgTVgMZBE)
+**Demo video:** [ToroPass: Full-Stack Toronet Identity Reference Demo](https://youtu.be/wK3rkSzY9C8)
 
 ## Why This Exists
 
