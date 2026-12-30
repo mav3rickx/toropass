@@ -2,7 +2,7 @@
 
 ToroPass is a full-stack Toronet identity reference project.
 
-License: [Apache-2.0](LICENSE)
+**Website:** [toropass.app](https://toropass.app) · **Built by:** [Caznor Studios](https://caznor.com) · **License:** [Apache-2.0](LICENSE)
 
 It gives Flutter developers a working identity flow they can use today:
 - a published Flutter SDK package for third-party apps on pub.dev

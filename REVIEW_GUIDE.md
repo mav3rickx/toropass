@@ -1,5 +1,7 @@
 # ToroPass Review Guide
 
+**Website:** [toropass.app](https://toropass.app) · **Built by:** [Caznor Studios](https://caznor.com)
+
 This guide is the fastest way for Toronet developers to understand, test, and integrate ToroPass without needing the private backend secrets used for the issuer infrastructure.
 
 ## Guide Goal

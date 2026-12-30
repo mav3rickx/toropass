@@ -2,9 +2,10 @@
 
 `toropass_client` is a Flutter package for launching ToroPass Wallet OAuth identity verification flows from third-party apps.
 
-Published package:
+Published package & website:
 
 - https://pub.dev/packages/toropass_client
+- https://toropass.app (built by [Caznor Studios](https://caznor.com))
 
 It handles:
 
